@@ -1,12 +1,12 @@
 {
-    "version": "0.3.81",
+    "version": "0.3.82",
     "description": "The fastest PDF toolkit — extract text, images, metadata, and more",
     "homepage": "https://github.com/yfedoseev/pdf_oxide",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yfedoseev/pdf_oxide/releases/download/v0.3.81/pdf_oxide-windows-x86_64-0.3.81.zip",
-            "hash": "4b93ef713a3376954c95081d1519386e50d9b2adaebf1b575d89f80f4edf4766"
+            "url": "https://github.com/yfedoseev/pdf_oxide/releases/download/v0.3.82/pdf_oxide-windows-x86_64-0.3.82.zip",
+            "hash": "7c626415f462fb2aaad4427c875a85d590435a0991dc69d8c06d8dd6f604109f"
         }
     },
     "bin": "pdf-oxide.exe",
